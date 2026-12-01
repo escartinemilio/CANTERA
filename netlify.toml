@@ -1,0 +1,9 @@
+# La web es estática: Netlify publica la carpeta site/ tal cual, sin compilar nada.
+[build]
+  publish = "site"
+  command = ""
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
