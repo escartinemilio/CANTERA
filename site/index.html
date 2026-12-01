@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cantera</title>
+<meta name="description" content="Buscador de empleo en startups de salud, longevidad, IA y quantum de Iberia y Latinoamérica, actualizado cada semana desde el portal de empleo de cada empresa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Idea de layout: cabecera fija, buscador grande arriba, filtros en columna izquierda y resultados como lista densa. */
+:root{
+  --bg:#f4f6f5; --surface:#ffffff; --ink:#14201c; --muted:#5d6b66; --line:#d9dfdc;
+  --accent:#0b6b55; --accent-ink:#ffffff; --accent-soft:#e2f0eb; --flag:#b4540a; --flag-soft:#fbeedd;
+  --display:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1614; --surface:#18211e; --ink:#e8efec; --muted:#9aaba5; --line:#2b3733;
+  --accent:#4fc3a1; --accent-ink:#06231b; --accent-soft:#17342c; --flag:#f0a964; --flag-soft:#3a2a17; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0f1614; --surface:#18211e; --ink:#e8efec; --muted:#9aaba5; --line:#2b3733;
+  --accent:#4fc3a1; --accent-ink:#06231b; --accent-soft:#17342c; --flag:#f0a964; --flag-soft:#3a2a17; color-scheme:dark;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--body)}
+a{color:var(--accent)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.logo{font:700 22px/1 var(--display);letter-spacing:-.02em;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo i{display:inline-block;width:14px;height:14px;background:var(--accent);clip-path:polygon(0 100%,35% 20%,60% 55%,78% 0,100% 100%)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{padding:6px 10px;border-radius:6px;text-decoration:none;color:var(--muted);font-weight:500}
+nav a.on{color:var(--ink);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.upd{margin-left:auto;font:400 12px var(--mono);color:var(--muted)}
+.hero{padding:36px 0 22px}
+.hero h1{font:700 clamp(28px,4.4vw,46px)/1.05 var(--display);letter-spacing:-.025em;margin:0 0 12px;max-width:21ch;text-wrap:balance}
+.hero p{max-width:66ch;color:var(--muted);margin:0 0 20px;font-size:16px}
+.searchbar{display:flex;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px;max-width:860px}
+.searchbar input{flex:1;min-width:0;border:0;background:transparent;padding:8px 10px;font-size:16px}
+.searchbar input:focus{outline:none}
+.btn{background:var(--accent);color:var(--accent-ink);border:0;border-radius:7px;padding:9px 16px;font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.btn.sm{padding:5px 10px;font-size:13px}
+.examples{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:3px 10px;font-size:13px;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:26px 0 8px}
+.fig{background:var(--surface);padding:14px 16px}
+.fig b{display:block;font:500 26px/1.1 var(--mono);font-variant-numeric:tabular-nums}
+.fig span{color:var(--muted);font-size:13px}
+.layout{display:grid;grid-template-columns:268px minmax(0,1fr);gap:24px;padding:18px 0 60px;align-items:start}
+@media (max-width:860px){.layout{grid-template-columns:1fr}}
+aside.filters{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:14px}
+aside h3{font:600 12px var(--body);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 6px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px}
+.field{display:flex;flex-direction:column;gap:4px}
+.field label{font-size:13px;color:var(--muted)}
+.field input,.field select,.field textarea{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 8px;width:100%}
+.check{display:flex;gap:7px;align-items:center;font-size:14px}
+.rhead{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.rhead h2{font:700 20px var(--display);margin:0;letter-spacing:-.01em}
+.rhead .sp{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.parsed{font-size:13px;color:var(--muted);margin:0 0 10px}
+.parsed b{color:var(--ink);font-weight:500}
+ul.jobs{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+ul.jobs li{padding:13px 16px;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px}
+ul.jobs li:first-child{border-top:0}
+.jt{font-weight:600;font-size:16px;text-decoration:none;color:var(--ink)}
+.jt:hover{color:var(--accent);text-decoration:underline}
+.jc{color:var(--muted);font-size:14px}
+.jc button{background:none;border:0;padding:0;color:var(--accent);cursor:pointer;font-weight:500}
+.tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
+.tag{font-size:12px;border-radius:4px;padding:1px 7px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.tag.sec{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
+.tag.new{background:var(--flag-soft);border-color:transparent;color:var(--flag);font-weight:600}
+.tag.sal{font-family:var(--mono);color:var(--ink)}
+.jdesc{grid-column:1/-1;color:var(--muted);font-size:13.5px;margin:2px 0 0;max-width:90ch}
+.jact{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.jdate{font:400 12px var(--mono);color:var(--muted);white-space:nowrap}
+.note{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.note input{flex:1;min-width:180px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:5px 8px;font-size:13px}
+.note select{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:5px 6px;font-size:13px}
+.empty{padding:28px;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:10px}
+.more{display:flex;justify-content:center;padding:16px}
+section.page{padding:26px 0 60px}
+section.page h2{font:700 28px/1.1 var(--display);letter-spacing:-.02em;margin:0 0 6px}
+section.page>p.lead{color:var(--muted);max-width:70ch;margin:0 0 18px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.card h4{margin:0;font:600 16px var(--body)}
+.card .n{font:500 22px var(--mono)}
+.card small{color:var(--muted)}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:9px 12px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+thead th{border-top:0;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600;white-space:nowrap}
+td.num,th.num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.band{position:relative;height:10px;background:var(--bg);border-radius:5px;min-width:160px}
+.band i{position:absolute;top:0;bottom:0;background:var(--accent);border-radius:5px;opacity:.75}
+.band u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+.twocol{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:22px;align-items:start}
+@media (max-width:900px){.twocol{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
+.panel h3{margin:0 0 8px;font:600 16px var(--body)}
+.callout{background:var(--flag-soft);color:var(--ink);border-radius:8px;padding:10px 12px;font-size:13.5px;margin:12px 0}
+h3.sub{font:600 17px var(--body);margin:26px 0 8px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:8px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+footer{border-top:1px solid var(--line);padding:18px 0 40px;color:var(--muted);font-size:13px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#buscar"><i></i>Cantera</a>
+  <nav id="nav">
+    <a href="#buscar">Buscar</a><a href="#empresas">Empresas</a><a href="#salarios">Salarios y niveles</a><a href="#guardadas">Guardadas <span id="savedN"></span></a><a href="#cobertura">Cobertura</a>
+  </nav>
+  <span class="upd" id="upd"></span>
+</div></header>
+
+<main class="wrap">
+<div id="v-buscar">
+  <div class="hero">
+    <h1>Las vacantes de las startups de salud, longevidad, IA y quantum de Iberia y Latinoamérica</h1>
+    <p>Cantera lee cada semana el portal de empleo de cada empresa y reúne sus vacantes en un solo buscador. Sin intermediarios: cada resultado enlaza a la oferta original.</p>
+    <form class="searchbar" id="nlform">
+      <input id="nl" type="search" placeholder="Describe el puesto: «data scientist senior en remoto para una startup de salud en España»" aria-label="Describe el puesto que buscas" autocomplete="off">
+      <button class="btn" type="submit">Buscar</button>
+    </form>
+    <div class="examples" id="examples"></div>
+    <div class="figs" id="figs"></div>
+  </div>
+  <div class="layout">
+    <aside class="filters" aria-label="Filtros">
+      <div><h3>Sector</h3><div class="fgroup" id="f-sector"></div></div>
+      <div><h3>Región</h3><div class="fgroup" id="f-region"></div></div>
+      <div class="field"><label for="f-pais">País</label><select id="f-pais"></select></div>
+      <div><h3>Nivel</h3><div class="fgroup" id="f-nivel"></div></div>
+      <div class="field"><label for="f-familia">Área</label><select id="f-familia"></select></div>
+      <div class="field"><label for="f-titles">Títulos de puesto (uno por línea)</label><textarea id="f-titles" rows="2" placeholder="product manager&#10;chief of staff"></textarea></div>
+      <div class="field"><label for="f-kw">Palabras clave (AND, OR, NOT, "frase")</label><input id="f-kw" placeholder='python AND (clinical OR "salud digital")'></div>
+      <div class="field"><label for="f-empresa">Empresa</label><select id="f-empresa"></select></div>
+      <div class="field"><label for="f-inversor">Inversor</label><select id="f-inversor"></select></div>
+      <div class="field"><label for="f-sal">Salario mínimo anual (EUR)</label><input id="f-sal" type="number" min="0" step="5000" placeholder="40000"></div>
+      <label class="check"><input type="checkbox" id="f-consal"> Solo con salario publicado</label>
+      <label class="check"><input type="checkbox" id="f-remoto"> Solo en remoto</label>
+      <label class="check"><input type="checkbox" id="f-nuevas"> Solo nuevas esta semana</label>
+      <div class="field"><label for="f-fecha">Publicada en</label><select id="f-fecha"><option value="">Cualquier fecha</option><option value="7">Últimos 7 días</option><option value="30">Últimos 30 días</option><option value="90">Últimos 90 días</option></select></div>
+      <button class="btn ghost" id="reset" type="button">Quitar filtros</button>
+    </aside>
+    <div>
+      <div class="rhead"><h2 id="rcount">Cargando vacantes…</h2>
+        <div class="sp">
+          <select id="sort" aria-label="Ordenar"><option value="fecha">Más recientes</option><option value="sal">Mayor salario</option><option value="empresa">Empresa</option></select>
+          <button class="btn ghost sm" id="savesearch" type="button">Guardar búsqueda</button>
+          <button class="btn ghost sm" id="export" type="button">Copiar CSV</button>
+        </div>
+      </div>
+      <p class="parsed" id="parsed" hidden></p>
+      <div id="results"></div>
+    </div>
+  </div>
+</div>
+
+<section class="page" id="v-empresas" hidden>
+  <h2>Empresas</h2>
+  <p class="lead">Las startups que Cantera sigue, con sus vacantes abiertas hoy. Pulsa una empresa para ver solo sus ofertas.</p>
+  <div class="rhead"><input id="cq" type="search" placeholder="Filtrar por nombre, país o inversor" style="max-width:340px;background:var(--surface);border:1px solid var(--line);border-radius:7px;padding:8px 10px;flex:1">
+    <label class="check"><input type="checkbox" id="conly" checked> Solo con vacantes abiertas</label></div>
+  <div class="cgrid" id="cgrid"></div>
+</section>
+
+<section class="page" id="v-salarios" hidden>
+  <h2>Salarios y niveles</h2>
+  <p class="lead">Bandas salariales construidas solo con los rangos que las propias empresas publican en sus vacantes. Importes brutos anuales convertidos a euros con tipos de cambio orientativos.</p>
+  <div class="rhead"><div class="fgroup" id="salreg"><button type="button" class="chip on" data-r="core">Iberia y LATAM</button><button type="button" class="chip" data-r="all">Todas las regiones</button></div></div>
+  <div class="callout" id="salnote"></div>
+  <div class="twocol">
+    <div>
+      <h3 class="sub" style="margin-top:0">Bandas por área y nivel</h3>
+      <div class="tblwrap"><table id="saltbl"></table></div>
+      <h3 class="sub">Rangos publicados por empresa</h3>
+      <div class="tblwrap"><table id="salco"></table></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <div class="panel"><h3>Equivalencia de niveles</h3>
+        <p style="color:var(--muted);font-size:13.5px;margin:0 0 10px">Cómo agrupa Cantera los títulos para poder compararlos entre empresas.</p>
+        <div class="tblwrap" style="border:0"><table id="ladder"></table></div>
+      </div>
+      <div class="panel"><h3>Aporta tu salario</h3>
+        <p style="color:var(--muted);font-size:13.5px;margin:0 0 10px">Anónimo. En este prototipo la aportación se guarda solo en tu navegador y no se envía a ningún servidor.</p>
+        <form id="salform" style="display:grid;gap:8px">
+          <div class="field"><label for="s-emp">Empresa</label><input id="s-emp" required></div>
+          <div class="field"><label for="s-tit">Puesto</label><input id="s-tit" required></div>
+          <div class="field"><label for="s-niv">Nivel</label><select id="s-niv"></select></div>
+          <div class="field"><label for="s-pais">País</label><input id="s-pais" required></div>
+          <div class="field"><label for="s-base">Salario bruto anual (EUR)</label><input id="s-base" type="number" min="0" required></div>
+          <div class="field"><label for="s-var">Variable y equity anual (EUR, opcional)</label><input id="s-var" type="number" min="0"></div>
+          <button class="btn" type="submit">Guardar aportación</button>
+        </form>
+        <p id="salmine" style="font-size:13px;color:var(--muted);margin:10px 0 0"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="v-guardadas" hidden>
+  <h2>Guardadas</h2>
+  <p class="lead">Tus vacantes guardadas, con nota y estado, y tus búsquedas. Se guardan en este navegador.</p>
+  <div class="rhead"><h3 class="sub" style="margin:0">Búsquedas guardadas</h3></div>
+  <div class="fgroup" id="searches" style="margin-bottom:18px"></div>
+  <div class="rhead"><h3 class="sub" style="margin:0">Vacantes</h3><div class="sp"><button class="btn ghost sm" id="exportsaved" type="button">Copiar CSV</button></div></div>
+  <div id="savedlist"></div>
+</section>
+
+<section class="page" id="v-cobertura" hidden>
+  <h2>Cobertura y método</h2>
+  <p class="lead">Qué empresas sigue Cantera, de dónde salen los datos y qué queda fuera.</p>
+  <div class="figs" id="covfigs"></div>
+  <div class="twocol" style="margin-top:18px">
+    <div>
+      <h3 class="sub" style="margin-top:0">Empresas en seguimiento</h3>
+      <div class="tblwrap"><table id="covtbl"></table></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <div class="panel"><h3>Cómo funciona</h3>
+        <ol style="margin:0;padding-left:18px;color:var(--muted);font-size:14px;display:grid;gap:6px">
+          <li>Una lista de startups de Iberia y Latinoamérica clasificadas por sector.</li>
+          <li>Un detector que localiza el portal de empleo que usa cada una.</li>
+          <li>Un rastreador semanal que lee las vacantes desde los canales públicos de esos portales.</li>
+          <li>Un clasificador que asigna país, área, nivel y salario cuando la oferta lo publica.</li>
+        </ol>
+      </div>
+      <div class="panel"><h3>Portales leídos</h3><div class="tblwrap" style="border:0"><table id="atstbl"></table></div></div>
+      <div class="panel"><h3>Límites actuales</h3>
+        <ul style="margin:0;padding-left:18px;color:var(--muted);font-size:14px;display:grid;gap:6px">
+          <li>Las empresas sin portal de empleo propio, o que solo publican en LinkedIn, aparecen en la lista pero sin vacantes.</li>
+          <li>En las empresas tecnológicas generalistas solo se incluyen los puestos de IA, datos o salud.</li>
+          <li>Los inversores se han anotado a mano solo donde hay certeza, por lo que ese filtro es parcial.</li>
+          <li>La fecha de publicación depende de lo que exponga cada portal. Cuando falta, se usa la fecha en que Cantera vio la vacante por primera vez.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Cantera, prototipo. Las ofertas pertenecen a cada empresa y enlazan a su portal original.</div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const na=s=>(s||"").normalize("NFKD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const fmt=n=>new Intl.NumberFormat("es-ES").format(n);
+const SECT={salud:"Salud",longevidad:"Longevidad",ia:"IA",quantum:"Quantum"};
+const PAIS={ES:"España",PT:"Portugal",BR:"Brasil",MX:"México",CO:"Colombia",AR:"Argentina",CL:"Chile",PE:"Perú",UY:"Uruguay",EC:"Ecuador",CR:"Costa Rica",LATAM:"LATAM (varios)",US:"Estados Unidos",UK:"Reino Unido",EU:"Resto de Europa"};
+const NIVELES=["Prácticas","Junior","Mid","Senior","Principal / Staff","Lead / Manager","Head / Director","Dirección"];
+const store={get(k,d){try{return JSON.parse(localStorage.getItem("cantera:"+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem("cantera:"+k,JSON.stringify(v))}catch(e){}}};
+let JOBS=[],COMP=[],META={},saved=store.get("saved",{}),searches=store.get("searches",[]),shown=40;
+const F={sector:new Set(),region:new Set(["Iberia","LATAM"]),nivel:new Set(),pais:"",familia:"",titles:"",kw:"",empresa:"",inversor:"",sal:"",consal:false,remoto:false,nuevas:false,fecha:"",q:""};
+
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),2200)}
+
+/* ---- palabras clave booleanas ---- */
+function tokenize(s){const out=[];const re=/"([^"]+)"|\(|\)|[^\s()]+/g;let m;while((m=re.exec(s)))out.push(m[1]!==undefined?{t:"w",v:na(m[1])}:m[0]==="("||m[0]===")"?{t:m[0]}:/^(and|y)$/i.test(m[0])?{t:"and"}:/^(or|o)$/i.test(m[0])?{t:"or"}:/^(not|no)$/i.test(m[0])?{t:"not"}:m[0].startsWith("-")&&m[0].length>1?{t:"nw",v:na(m[0].slice(1))}:{t:"w",v:na(m[0])});return out}
+function compileKw(s){const tk=tokenize(s);let i=0;
+  function prim(){const k=tk[i];if(!k)return()=>true;if(k.t==="("){i++;const e=or();if(tk[i]&&tk[i].t===")")i++;return e}
+    if(k.t==="not"){i++;const e=prim();return x=>!e(x)} if(k.t==="nw"){i++;return x=>!x.includes(k.v)} if(k.t==="w"){i++;return x=>x.includes(k.v)} i++;return()=>true}
+  function and(){let l=prim();while(tk[i]&&tk[i].t!=="or"&&tk[i].t!==")"){if(tk[i].t==="and")i++;const r=prim(),a=l;l=x=>a(x)&&r(x)}return l}
+  function or(){let l=and();while(tk[i]&&tk[i].t==="or"){i++;const r=and(),a=l;l=x=>a(x)||r(x)}return l}
+  return or()}
+
+/* ---- búsqueda en lenguaje natural (reglas, sin servidor) ---- */
+const NL=[
+  [/\b(remot[oa]s?|teletrabajo|en remoto|remote)\b/,f=>f.remoto=true,"remoto"],
+  [/\b(espana|spain|madrid|barcelona|valencia)\b/,f=>f.pais="ES","España"],[/\b(portugal|lisboa|oporto)\b/,f=>f.pais="PT","Portugal"],
+  [/\b(brasil|brazil|sao paulo)\b/,f=>f.pais="BR","Brasil"],[/\b(mexico|cdmx)\b/,f=>f.pais="MX","México"],[/\b(colombia|bogota|medellin)\b/,f=>f.pais="CO","Colombia"],
+  [/\b(argentina|buenos aires)\b/,f=>f.pais="AR","Argentina"],[/\b(chile|santiago)\b/,f=>f.pais="CL","Chile"],
+  [/\b(latam|latinoamerica|america latina)\b/,f=>{f.region=new Set(["LATAM"])},"LATAM"],[/\b(iberia|peninsula)\b/,f=>{f.region=new Set(["Iberia"])},"Iberia"],
+  [/\b(salud|health|healthtech|sanidad|biotech|medtech|clinic[oa])\b/,f=>f.sector.add("salud"),"sector salud"],[/\b(longevidad|longevity|envejecimiento)\b/,f=>f.sector.add("longevidad"),"sector longevidad"],
+  [/\b(quantum|cuantic[oa])\b/,f=>f.sector.add("quantum"),"sector quantum"],[/\b(startup de ia|empresa de ia|sector ia)\b/,f=>f.sector.add("ia"),"sector IA"],
+  [/\b(practicas|becari[oa]|intern)\b/,f=>f.nivel.add("Prácticas"),"prácticas"],[/\b(junior|jr)\b/,f=>f.nivel.add("Junior"),"junior"],[/\b(senior|sr)\b/,f=>f.nivel.add("Senior"),"senior"],
+  [/\b(staff|principal)\b/,f=>f.nivel.add("Principal / Staff"),"staff"],[/\b(director[a]?|head)\b/,f=>f.nivel.add("Head / Director"),"dirección de área"],
+  [/\b(con salario|salario publicado)\b/,f=>f.consal=true,"con salario"],[/\b(nuev[ao]s?|esta semana)\b/,f=>f.nuevas=true,"nuevas"],
+];
+const STOP=new Set("de del la el los las un una en para con que por y o a al como soy busco quiero puesto puestos trabajo empleo rol role vacante vacantes startup startups empresa empresas una uno mi me se es the in at for of and".split(" "));
+const SYN={pm:"product manager",cos:"chief of staff",ds:"data scientist",ml:"machine learning",ingeniero:"engineer",ingeniera:"engineer",desarrollador:"developer",desarrolladora:"developer",cientifico:"scientist",cientifica:"scientist",datos:"data",producto:"product",ventas:"sales",finanzas:"finance",operaciones:"operations",medico:"medic",medica:"medic",enfermero:"enfermer",enfermera:"enfermer",disenador:"design",disenadora:"design"};
+function parseNL(q){resetF(false);let t=" "+na(q)+" ";const got=[];
+  const sm=t.match(/(\d{2,3})\s?k|(\d{5,6})\s?(?:€|eur|euros)/);if(sm){F.sal=String(sm[1]?+sm[1]*1000:+sm[2]);got.push("salario desde "+fmt(+F.sal)+" €");t=t.replace(sm[0]," ")}
+  for(const[rx,fn,lab]of NL){if(rx.test(t)){fn(F);got.push(lab);t=t.replace(new RegExp(rx.source,"g")," ")}}
+  const words=t.split(/[^a-z0-9+#.]+/).filter(w=>w.length>1&&!STOP.has(w)).map(w=>SYN[w]||w);
+  F.q=words.join(" ");if(F.q)got.push("texto: "+F.q);return got}
+
+/* ---- filtrado ---- */
+function daysAgo(d){return d?Math.floor((Date.now()-new Date(d+"T00:00:00Z"))/864e5):9999}
+function match(j,kwfn,titles,qw){
+  if(F.sector.size&&!j.sectores.some(s=>F.sector.has(s)))return false;
+  if(F.region.size&&!j.regiones.some(r=>F.region.has(r)))return false;
+  if(F.pais&&!j.paises.includes(F.pais))return false;
+  if(F.nivel.size&&!F.nivel.has(j.nivel))return false;
+  if(F.familia&&j.familia!==F.familia)return false;
+  if(F.empresa&&j.empresa!==F.empresa)return false;
+  if(F.inversor&&!(j._inv||[]).includes(F.inversor))return false;
+  if(F.remoto&&!j.remoto)return false;
+  if(F.nuevas&&!j.nueva)return false;
+  if(F.consal&&!j.salario_eur)return false;
+  if(F.sal&&!(j.salario_eur&&j.salario_eur[1]>=+F.sal))return false;
+  if(F.fecha&&daysAgo(j.publicado||j.visto)>+F.fecha)return false;
+  if(titles.length&&!titles.some(t=>j._t.includes(t)))return false;
+  if(kwfn&&!kwfn(j._all))return false;
+  if(qw.length&&!qw.every(w=>j._all.includes(w)))return false;
+  return true}
+function current(){const kwfn=F.kw.trim()?compileKw(F.kw):null;const titles=F.titles.split(/\n|;/).map(na).map(s=>s.trim()).filter(Boolean);const qw=F.q?F.q.split(" ").filter(Boolean):[];
+  let r=JOBS.filter(j=>match(j,kwfn,titles,qw));const s=$("#sort").value;
+  if(s==="sal")r.sort((a,b)=>(b.salario_eur?b.salario_eur[1]:0)-(a.salario_eur?a.salario_eur[1]:0));
+  else if(s==="empresa")r.sort((a,b)=>a.empresa.localeCompare(b.empresa,"es"));
+  return r}
+function salTxt(j){const s=j.salario;if(!s)return"";const f=v=>v>=1000?Math.round(v/1000)+"k":v;const sym={EUR:"€",USD:"US$",GBP:"£",BRL:"R$"}[s.moneda]||s.moneda;return (s.max&&s.max!==s.min?f(s.min)+" a "+f(s.max):f(s.min))+" "+sym+" / "+s.periodo}
+function jobLi(j,withNote){const sv=saved[j.id];const loc=j.ubicacion||(j.geo_inferida?(PAIS[j.paises[0]]||"")+" (sede)":"");
+  return `<li data-id="${j.id}"><div><a class="jt" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.titulo)}</a>
+   <div class="jc"><button type="button" data-co="${esc(j.empresa)}">${esc(j.empresa)}</button>${loc?" · "+esc(loc):""}${j.remoto?" · Remoto":""}</div>
+   <div class="tags">${j.nueva?'<span class="tag new">Nueva</span>':""}${j.sectores.map(s=>`<span class="tag sec">${SECT[s]||s}</span>`).join("")}<span class="tag">${esc(j.familia)}</span><span class="tag">${esc(j.nivel)}</span>${j.salario?`<span class="tag sal">${esc(salTxt(j))}</span>`:""}</div></div>
+   <div class="jact"><span class="jdate">${esc(j.publicado||("visto "+j.visto))}</span><button class="btn ${sv?"":"ghost"} sm" type="button" data-save="${j.id}">${sv?"Guardada":"Guardar"}</button></div>
+   ${j.desc&&!withNote?`<p class="jdesc">${esc(j.desc.slice(0,230))}${j.desc.length>230?"…":""}</p>`:""}
+   ${withNote?`<div class="note"><select data-st="${j.id}" aria-label="Estado">${["Pendiente","Solicitada","Entrevista","Oferta","Descartada","Completada"].map(o=>`<option${sv&&sv.estado===o?" selected":""}>${o}</option>`).join("")}</select><input data-note="${j.id}" placeholder="Nota" value="${esc(sv&&sv.nota||"")}" aria-label="Nota"></div>`:""}</li>`}
+function render(){const r=current();$("#rcount").textContent=fmt(r.length)+(r.length===1?" vacante":" vacantes");
+  $("#results").innerHTML=r.length?`<ul class="jobs">${r.slice(0,shown).map(j=>jobLi(j)).join("")}</ul>${r.length>shown?`<div class="more"><button class="btn ghost" id="more" type="button">Mostrar ${Math.min(40,r.length-shown)} más</button></div>`:""}`:`<div class="empty">Ninguna vacante cumple estos filtros. Prueba a quitar alguno o a ampliar la región.</div>`;
+  syncUI()}
+function chips(el,vals,set,lab){$(el).innerHTML=vals.map(v=>`<button type="button" class="chip${set.has(v)?" on":""}" data-v="${esc(v)}">${esc(lab?lab(v):v)}</button>`).join("")}
+function syncUI(){chips("#f-sector",Object.keys(SECT),F.sector,v=>SECT[v]);chips("#f-region",["Iberia","LATAM","Otros"],F.region);chips("#f-nivel",NIVELES,F.nivel);
+  for(const k of["pais","familia","empresa","inversor","sal","fecha","kw","titles"])$("#f-"+k).value=F[k];for(const k of["consal","remoto","nuevas"])$("#f-"+k).checked=F[k];
+  $("#savedN").textContent=Object.keys(saved).length?"("+Object.keys(saved).length+")":""}
+function resetF(all=true){F.sector=new Set();F.region=new Set(["Iberia","LATAM"]);F.nivel=new Set();for(const k of["pais","familia","titles","kw","empresa","inversor","sal","fecha","q"])F[k]="";F.consal=F.remoto=F.nuevas=false;if(all){$("#nl").value="";$("#parsed").hidden=true}}
+function csv(rows){const h=["titulo","empresa","ubicacion","paises","remoto","area","nivel","salario","publicado","url","estado","nota"];const q=v=>'"'+String(v??"").replace(/"/g,'""')+'"';
+  return h.join(",")+"\n"+rows.slice(0,250).map(j=>[j.titulo,j.empresa,j.ubicacion,j.paises.join(" "),j.remoto?"si":"no",j.familia,j.nivel,salTxt(j),j.publicado||j.visto,j.url,(saved[j.id]||{}).estado||"",(saved[j.id]||{}).nota||""].map(q).join(",")).join("\n")}
+async function copy(t,ok){try{await navigator.clipboard.writeText(t);toast(ok)}catch(e){toast("El navegador ha bloqueado el portapapeles")}}
+
+/* ---- empresas ---- */
+function spark(h){if(!h||h.length<2)return'<small>Evolución disponible desde la segunda semana</small>';const w=120,ht=26,mx=Math.max(...h.map(x=>x[1]),1);const pts=h.map((x,i)=>[i*(w/(h.length-1)),ht-2-(x[1]/mx)*(ht-4)]);
+  return `<svg width="${w}" height="${ht}" viewBox="0 0 ${w} ${ht}" role="img" aria-label="Evolución de vacantes"><polyline fill="none" stroke="var(--accent)" stroke-width="1.5" points="${pts.map(p=>p.join(",")).join(" ")}"/><circle cx="${pts.at(-1)[0]}" cy="${pts.at(-1)[1]}" r="2.5" fill="var(--accent)"/></svg>`}
+function renderCompanies(){const q=na($("#cq").value),only=$("#conly").checked;
+  const list=COMP.filter(c=>(!only||c.vacantes>0)&&(!q||na(c.nombre+" "+(PAIS[c.pais]||"")+" "+c.inversores.join(" ")+" "+c.sectores.join(" ")).includes(q))).sort((a,b)=>b.vacantes-a.vacantes||a.nombre.localeCompare(b.nombre,"es"));
+  $("#cgrid").innerHTML=list.map(c=>{const js=JOBS.filter(j=>j.empresa===c.nombre&&j.salario_eur);const med=js.length?Math.round(js.map(j=>(j.salario_eur[0]+j.salario_eur[1])/2).sort((a,b)=>a-b)[Math.floor(js.length/2)]/1000):null;
+    return `<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline"><h4>${esc(c.nombre)}</h4><span class="n">${c.vacantes}</span></div>
+    <small>${esc(PAIS[c.pais]||c.pais)} · <a href="https://${esc(c.dominio)}" target="_blank" rel="noopener">${esc(c.dominio)}</a></small>
+    <div class="tags">${c.sectores.map(s=>`<span class="tag sec">${SECT[s]}</span>`).join("")}${c.modo==="filtro"?'<span class="tag">Solo puestos de IA y salud</span>':""}${med?`<span class="tag sal">mediana publicada ${med}k €</span>`:""}</div>
+    ${c.inversores.length?`<small>Inversores: ${esc(c.inversores.join(", "))}</small>`:""}
+    ${c.ats?spark(c.historico):`<small>${c.ats_detectado?"Publica en un canal que Cantera no lee todavía":"Sin portal de empleo detectado"}</small>`}
+    ${c.vacantes?`<button class="btn ghost sm" type="button" data-co="${esc(c.nombre)}" style="align-self:flex-start">Ver sus ${c.vacantes} vacantes</button>`:""}</div>`}).join("")||'<div class="empty">Ninguna empresa coincide.</div>'}
+
+/* ---- salarios ---- */
+const pct=(a,p)=>{const s=[...a].sort((x,y)=>x-y);const i=(s.length-1)*p;const lo=Math.floor(i),hi=Math.ceil(i);return s[lo]+(s[hi]-s[lo])*(i-lo)};
+let SALREG="core";
+function renderSalaries(){const js=JOBS.filter(j=>j.salario_eur&&(SALREG==="all"||j.regiones.some(r=>r!=="Otros")));$$("#salreg .chip").forEach(b=>b.classList.toggle("on",b.dataset.r===SALREG));const g={};for(const j of js){const k=j.familia+"|"+j.nivel;(g[k]=g[k]||[]).push(j)}
+  const rows=Object.entries(g).map(([k,a])=>{const mids=a.map(j=>(j.salario_eur[0]+j.salario_eur[1])/2);return{k,n:a.length,lo:Math.min(...a.map(j=>j.salario_eur[0])),hi:Math.max(...a.map(j=>j.salario_eur[1])),p25:pct(mids,.25),p50:pct(mids,.5),p75:pct(mids,.75)}}).sort((a,b)=>b.n-a.n);
+  const mx=Math.max(1,...rows.map(r=>r.hi));const k=v=>Math.round(v/1000)+"k";
+  $("#salnote").textContent=`Muestra actual: ${fmt(js.length)} vacantes con salario publicado de ${new Set(js.map(j=>j.empresa)).size} empresas, sobre ${fmt(JOBS.filter(j=>SALREG==="all"||j.regiones.some(r=>r!=="Otros")).length)} vacantes rastreadas en esa selección. Con muestras de menos de 5 ofertas la banda es solo orientativa. La base crecerá con cada rastreo semanal y con las aportaciones anónimas.`;
+  $("#saltbl").innerHTML=`<thead><tr><th>Área</th><th>Nivel</th><th class="num">Ofertas</th><th class="num">P25</th><th class="num">Mediana</th><th class="num">P75</th><th>Rango publicado (mín. a máx.)</th></tr></thead><tbody>${rows.map(r=>{const[f,n]=r.k.split("|");return `<tr><td>${esc(f)}</td><td>${esc(n)}</td><td class="num">${r.n}</td><td class="num">${k(r.p25)}</td><td class="num">${k(r.p50)}</td><td class="num">${k(r.p75)}</td><td><div class="band" title="${k(r.lo)} a ${k(r.hi)} €"><i style="left:${r.lo/mx*100}%;width:${Math.max(1.5,(r.hi-r.lo)/mx*100)}%"></i><u style="left:${r.p50/mx*100}%"></u></div></td></tr>`}).join("")||'<tr><td colspan="7">Todavía no hay vacantes con salario publicado.</td></tr>'}</tbody>`;
+  $("#salco").innerHTML=`<thead><tr><th>Empresa</th><th>Puesto</th><th>Nivel</th><th>País</th><th class="num">Rango original</th><th class="num">EUR / año</th></tr></thead><tbody>${js.sort((a,b)=>a.empresa.localeCompare(b.empresa,"es")||b.salario_eur[1]-a.salario_eur[1]).map(j=>`<tr><td>${esc(j.empresa)}</td><td><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.titulo)}</a></td><td>${esc(j.nivel)}</td><td>${esc(j.paises.map(p=>PAIS[p]||p).join(", "))}</td><td class="num">${esc(salTxt(j))}</td><td class="num">${k(j.salario_eur[0])} a ${k(j.salario_eur[1])}</td></tr>`).join("")}</tbody>`;
+  const L=[["Prácticas","Intern, Becario/a, Estagiário/a, Trainee"],["Junior","Junior, Associate, Assistant, Auxiliar"],["Mid","Sin prefijo, Pleno, Semi Senior, II"],["Senior","Senior, Sr., Sênior, III"],["Principal / Staff","Staff, Principal, Distinguished"],["Lead / Manager","Team Lead, Engineering Manager, Coordinador/a, Responsable"],["Head / Director","Head of, Director/a, Gerente"],["Dirección","VP, C-level, Country Manager, General Manager"]];
+  const cnt={};for(const j of JOBS)cnt[j.nivel]=(cnt[j.nivel]||0)+1;
+  $("#ladder").innerHTML=`<thead><tr><th>Nivel Cantera</th><th>Títulos habituales</th><th class="num">Vacantes</th></tr></thead><tbody>${L.map(l=>`<tr><td>${l[0]}</td><td style="color:var(--muted)">${l[1]}</td><td class="num">${fmt(cnt[l[0]]||0)}</td></tr>`).join("")}</tbody>`;
+  $("#s-niv").innerHTML=NIVELES.map(n=>`<option>${n}</option>`).join("");const mine=store.get("aportes",[]);$("#salmine").textContent=mine.length?`Has guardado ${mine.length} aportación${mine.length>1?"es":""} en este navegador.`:""}
+
+/* ---- guardadas y cobertura ---- */
+function renderSaved(){const ids=Object.keys(saved);const map=new Map(JOBS.map(j=>[j.id,j]));const js=ids.map(i=>map.get(i)||saved[i].snap).filter(Boolean);
+  $("#savedlist").innerHTML=js.length?`<ul class="jobs">${js.map(j=>jobLi(j,true)).join("")}</ul>`:'<div class="empty">Aún no has guardado ninguna vacante. Usa el botón Guardar en los resultados.</div>';
+  $("#searches").innerHTML=searches.length?searches.map((s,i)=>`<span class="chip" data-run="${i}">${esc(s.nombre)}</span><button class="chip" type="button" data-del="${i}" aria-label="Borrar búsqueda ${esc(s.nombre)}">×</button>`).join(""):'<small style="color:var(--muted)">Ninguna todavía. En Buscar, pulsa Guardar búsqueda.</small>'}
+function renderCoverage(){const m=META;const fig=(n,l)=>`<div class="fig"><b>${n}</b><span>${l}</span></div>`;
+  $("#covfigs").innerHTML=fig(fmt(m.empresas_semilla),"startups en seguimiento")+fig(fmt(m.empresas_rastreables),"con portal de empleo legible")+fig(fmt(m.empresas_con_vacantes),"con vacantes abiertas hoy")+fig(fmt(m.vacantes),"vacantes rastreadas")+fig(fmt(m.con_salario),"con salario publicado");
+  $("#covtbl").innerHTML=`<thead><tr><th>Empresa</th><th>País</th><th>Sector</th><th>Portal</th><th class="num">Vacantes</th></tr></thead><tbody>${[...COMP].sort((a,b)=>b.vacantes-a.vacantes||a.nombre.localeCompare(b.nombre,"es")).map(c=>`<tr><td>${esc(c.nombre)}</td><td>${esc(PAIS[c.pais]||c.pais)}</td><td>${c.sectores.map(s=>SECT[s]).join(", ")}</td><td>${c.ats?esc(c.ats.replace("_custom","")):`<span style="color:var(--muted)">${c.ats_detectado?esc(c.ats_detectado)+" (no leído)":"no detectado"}</span>`}</td><td class="num">${c.ats?c.vacantes:"·"}</td></tr>`).join("")}</tbody>`;
+  $("#atstbl").innerHTML=`<thead><tr><th>Portal</th><th class="num">Empresas</th></tr></thead><tbody>${Object.entries(m.por_ats).map(([a,n])=>`<tr><td>${esc(a.replace("_custom"," (dominio propio)"))}</td><td class="num">${n}</td></tr>`).join("")}</tbody>`}
+
+/* ---- navegación ---- */
+const VIEWS=["buscar","empresas","salarios","guardadas","cobertura"];
+function route(){const h=(location.hash||"#buscar").slice(1);const v=VIEWS.includes(h)?h:"buscar";for(const x of VIEWS)$("#v-"+x).hidden=x!==v;$$("#nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+v));
+  if(v==="empresas")renderCompanies();if(v==="salarios")renderSalaries();if(v==="guardadas")renderSaved();if(v==="cobertura")renderCoverage();if(v==="buscar")render()}
+
+function wire(){
+  $("#nlform").addEventListener("submit",e=>{e.preventDefault();const q=$("#nl").value.trim();if(!q){resetF();shown=40;render();return}const got=parseNL(q);$("#parsed").hidden=false;$("#parsed").innerHTML="Interpretado como: <b>"+esc(got.join(" · ")||"todas las vacantes")+"</b>";shown=40;render()});
+  $("#examples").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){$("#nl").value=b.textContent;$("#nlform").requestSubmit()}});
+  for(const[id,set]of[["#f-sector",()=>F.sector],["#f-region",()=>F.region],["#f-nivel",()=>F.nivel]])$(id).addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const s=set(),v=b.dataset.v;s.has(v)?s.delete(v):s.add(v);shown=40;render()});
+  for(const k of["pais","familia","empresa","inversor","fecha"])$("#f-"+k).addEventListener("change",e=>{F[k]=e.target.value;shown=40;render()});
+  for(const k of["sal","kw","titles"])$("#f-"+k).addEventListener("change",e=>{F[k]=e.target.value;shown=40;render()});
+  for(const k of["consal","remoto","nuevas"])$("#f-"+k).addEventListener("change",e=>{F[k]=e.target.checked;shown=40;render()});
+  $("#sort").addEventListener("change",render);$("#reset").addEventListener("click",()=>{resetF();shown=40;render()});
+  $("#export").addEventListener("click",()=>copy(csv(current()),"CSV copiado (hasta 250 vacantes). Pégalo en una hoja de cálculo."));
+  $("#exportsaved").addEventListener("click",()=>{const map=new Map(JOBS.map(j=>[j.id,j]));copy(csv(Object.keys(saved).map(i=>map.get(i)||saved[i].snap).filter(Boolean)),"CSV de guardadas copiado")});
+  $("#savesearch").addEventListener("click",()=>{const n=($("#nl").value.trim()||[...F.sector].map(s=>SECT[s]).concat([F.pais&&PAIS[F.pais],F.familia,F.empresa,F.kw,F.titles.replace(/\n/g,", ")]).filter(Boolean).join(" · ")||"Todas las vacantes").slice(0,60);
+    searches.push({nombre:n,f:{...F,sector:[...F.sector],region:[...F.region],nivel:[...F.nivel]}});store.set("searches",searches);toast("Búsqueda guardada")});
+  document.addEventListener("click",e=>{const t=e.target;
+    if(t.dataset.save){const id=t.dataset.save;if(saved[id])delete saved[id];else{const j=JOBS.find(x=>x.id===id);saved[id]={estado:"Pendiente",nota:"",snap:j}}store.set("saved",saved);route()}
+    else if(t.dataset.co){resetF();F.empresa=t.dataset.co;F.region=new Set();location.hash="#buscar";shown=40;route();window.scrollTo(0,0)}
+    else if(t.id==="more"){shown+=40;render()}
+    else if(t.dataset.run){const s=searches[+t.dataset.run].f;Object.assign(F,s,{sector:new Set(s.sector),region:new Set(s.region),nivel:new Set(s.nivel)});location.hash="#buscar";route()}
+    else if(t.dataset.del){searches.splice(+t.dataset.del,1);store.set("searches",searches);renderSaved()}});
+  document.addEventListener("change",e=>{const t=e.target;if(t.dataset.st&&saved[t.dataset.st]){saved[t.dataset.st].estado=t.value;store.set("saved",saved)}if(t.dataset.note&&saved[t.dataset.note]){saved[t.dataset.note].nota=t.value;store.set("saved",saved)}});
+  $("#salreg").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){SALREG=b.dataset.r;renderSalaries()}});
+  $("#cq").addEventListener("input",renderCompanies);$("#conly").addEventListener("change",renderCompanies);
+  $("#salform").addEventListener("submit",e=>{e.preventDefault();const a=store.get("aportes",[]);a.push({empresa:$("#s-emp").value,puesto:$("#s-tit").value,nivel:$("#s-niv").value,pais:$("#s-pais").value,base:+$("#s-base").value,variable:+$("#s-var").value||0,fecha:new Date().toISOString().slice(0,10)});store.set("aportes",a);e.target.reset();renderSalaries();toast("Aportación guardada en este navegador")});
+  window.addEventListener("hashchange",route)}
+
+async function init(){
+  try{[JOBS,COMP,META]=await Promise.all(["jobs","companies","meta"].map(f=>fetch("data/"+f+".json").then(r=>{if(!r.ok)throw new Error(f);return r.json()})))}
+  catch(e){$("#rcount").textContent="No se han podido cargar los datos";$("#results").innerHTML='<div class="empty">Falta la carpeta data junto a esta página. Ejecuta el rastreador para generarla.</div>';return}
+  const inv=new Map(COMP.map(c=>[c.nombre,c.inversores]));for(const j of JOBS){j._inv=inv.get(j.empresa)||[];j._t=na(j.titulo);j._all=na([j.titulo,j.empresa,j.depto,j.ubicacion,j.desc,j.familia,j.nivel].join(" "))}
+  const opt=(el,vals,first,lab)=>$(el).innerHTML=`<option value="">${first}</option>`+vals.map(v=>`<option value="${esc(v)}">${esc(lab?lab(v):v)}</option>`).join("");
+  const pc={};for(const j of JOBS)for(const p of j.paises)pc[p]=(pc[p]||0)+1;
+  opt("#f-pais",Object.keys(pc).sort((a,b)=>pc[b]-pc[a]),"Todos",v=>(PAIS[v]||v)+" ("+pc[v]+")");
+  opt("#f-familia",Object.keys(META.por_familia),"Todas",v=>v+" ("+META.por_familia[v]+")");
+  opt("#f-empresa",COMP.filter(c=>c.vacantes).map(c=>c.nombre).sort((a,b)=>a.localeCompare(b,"es")),"Todas");
+  opt("#f-inversor",[...new Set(COMP.filter(c=>c.vacantes).flatMap(c=>c.inversores))].sort((a,b)=>a.localeCompare(b,"es")),"Todos");
+  $("#upd").textContent="Actualizado "+META.actualizado.split("-").reverse().join("/");
+  const core=JOBS.filter(j=>j.regiones.some(r=>r!=="Otros")).length;const fig=(n,l)=>`<div class="fig"><b>${n}</b><span>${l}</span></div>`;
+  $("#figs").innerHTML=fig(fmt(core),"vacantes en Iberia y LATAM")+fig(fmt(META.por_region.Iberia||0),"en España y Portugal")+fig(fmt(META.por_region.LATAM||0),"en Latinoamérica")+fig(fmt(META.empresas_con_vacantes),"startups contratando")+fig(fmt(META.remotas),"en remoto");
+  $("#examples").innerHTML=["senior en remoto","product manager salud España","machine learning Brasil","quantum","longevidad","Portugal con salario"].map(x=>`<button type="button" class="chip">${x}</button>`).join("");
+  wire();route()}
+init();
+</script>
+</body>
+</html>

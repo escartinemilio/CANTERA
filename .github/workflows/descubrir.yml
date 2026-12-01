@@ -1,0 +1,23 @@
+name: Redescubrir portales (mensual)
+on:
+  schedule:
+    - cron: "41 4 1 * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  descubrir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python crawler/discover.py && python crawler/guess.py
+      - run: |
+          git config user.name "cantera-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/companies.json
+          git diff --cached --quiet || git commit -m "Portales redescubiertos $(date -u +%F)"
+          git push

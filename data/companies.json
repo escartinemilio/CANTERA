@@ -1,0 +1,4813 @@
+[
+ {
+  "nombre": "Idoven",
+  "dominio": "idoven.ai",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [
+   "Insight Partners",
+   "Northzone",
+   "Wayra"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "workable",
+  "slug": "idoven",
+  "candidatos": [
+   "workable:idoven"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Quibim",
+  "dominio": "quibim.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [
+   "Asabys Partners",
+   "Buenavista Equity Partners",
+   "Amadeus Capital Partners"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "personio",
+  "slug": "quibim",
+  "candidatos": [
+   "personio:quibim"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Koa Health",
+  "dominio": "koahealth.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [
+   "Ancora Finance Group",
+   "Wellington Partners",
+   "MTIP"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Savana",
+  "dominio": "savanamed.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [
+   "Seaya Ventures",
+   "Cathay Innovation"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "linkedin",
+  "slug": "savanamed",
+  "candidatos": [
+   "linkedin:savanamed"
+  ],
+  "origen": null
+ },
+ {
+  "nombre": "Mediktor",
+  "dominio": "mediktor.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Top Doctors",
+  "dominio": "topdoctors.es",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": "teamtailor",
+  "slug": "topdoctors",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "nombre del portal: Top Doctors Group"
+ },
+ {
+  "nombre": "Docplanner (Doctoralia)",
+  "dominio": "docplanner.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [
+   "One Peak",
+   "Goldman Sachs Asset Management",
+   "Point Nine"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "ashby",
+  "slug": "docplanner",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "dominio en ofertas"
+ },
+ {
+  "nombre": "Qida",
+  "dominio": "qida.es",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "longevidad"
+  ],
+  "inversores": [
+   "Asabys Partners"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "teamtailor",
+  "slug": "qida",
+  "candidatos": [
+   "teamtailor:qida"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Cuideo",
+  "dominio": "cuideo.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "factorial",
+  "slug": "cuideo",
+  "candidatos": [
+   "factorial:cuideo"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Tucuvi",
+  "dominio": "tucuvi.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [
+   "Seaya Ventures",
+   "Kfund"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "factorial",
+  "slug": "tucuvipeople",
+  "candidatos": [
+   "factorial:tucuvipeople"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Methinks AI",
+  "dominio": "methinks.ai",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Sycai Medical",
+  "dominio": "sycaimedical.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Aortyx",
+  "dominio": "aortyx.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Inbrain Neuroelectronics",
+  "dominio": "inbrain-neuroelectronics.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [
+   "Asabys Partners",
+   "imec.xpand"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "personio",
+  "slug": "inbrain-neuroelectronics",
+  "candidatos": [
+   "personio:inbrain-neuroelectronics"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Nostrum Biodiscovery",
+  "dominio": "nostrumbiodiscovery.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "SpliceBio",
+  "dominio": "splice.bio",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [
+   "Ysios Capital",
+   "UCB Ventures"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null,
+  "validacion": "nombre del portal: Splice"
+ },
+ {
+  "nombre": "Integra Therapeutics",
+  "dominio": "integra-tx.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Ona Therapeutics",
+  "dominio": "ona-therapeutics.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [
+   "Asabys Partners"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Minoryx Therapeutics",
+  "dominio": "minoryx.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [
+   "Ysios Capital"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Amadix",
+  "dominio": "amadix.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Universal DX",
+  "dominio": "universaldx.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "greenhouse",
+  "slug": "universaldx",
+  "candidatos": [
+   "greenhouse:universaldx"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Made of Genes",
+  "dominio": "madeofgenes.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Elma Care",
+  "dominio": "elma.care",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "MediQuo",
+  "dominio": "mediquo.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Vitaance",
+  "dominio": "vitaance.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Durcal",
+  "dominio": "durcal.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Rosita Longevity",
+  "dominio": "rositalongevity.com",
+  "pais": "ES",
+  "sectores": [
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Zoundream",
+  "dominio": "zoundream.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "workable",
+  "slug": "zoundream",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "nombre del portal: Zoundream"
+ },
+ {
+  "nombre": "Bitbrain",
+  "dominio": "bitbrain.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Neuroelectrics",
+  "dominio": "neuroelectrics.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "personio",
+  "slug": "neuroelectrics",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "dominio en ofertas"
+ },
+ {
+  "nombre": "Biel Glasses",
+  "dominio": "bielglasses.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "ABLE Human Motion",
+  "dominio": "ablehumanmotion.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Rob Surgical",
+  "dominio": "robsurgical.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Deepull",
+  "dominio": "deepull.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "VIVEbiotech",
+  "dominio": "vivebiotech.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Peptomyc",
+  "dominio": "peptomyc.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "MiMARK",
+  "dominio": "mimark.es",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Loop Diagnostics",
+  "dominio": "loop-dx.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "HumanITcare",
+  "dominio": "humanitcare.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Doctomatic",
+  "dominio": "doctomatic.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "TRAK",
+  "dominio": "trakphysio.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "DyCare",
+  "dominio": "dycare.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Amelia Virtual Care",
+  "dominio": "ameliavirtualcare.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "ifeel",
+  "dominio": "ifeelonline.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "workable",
+  "slug": "ifeelonline",
+  "candidatos": [
+   "workable:ifeelonline"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Clinic Cloud",
+  "dominio": "clinic-cloud.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Legit.Health",
+  "dominio": "legit.health",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "IOMED",
+  "dominio": "iomed.health",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Naru Intelligence",
+  "dominio": "naruintelligence.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Biorce",
+  "dominio": "biorce.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Genomcore",
+  "dominio": "genomcore.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Flomics",
+  "dominio": "flomics.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "teamtailor_custom",
+  "slug": "careers.flomics.com",
+  "candidatos": [
+   "teamtailor_custom:careers.flomics.com"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Nuubo",
+  "dominio": "nuubo.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Medlumics",
+  "dominio": "medlumics.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Aelix Therapeutics",
+  "dominio": "aelixtherapeutics.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Highlight Therapeutics",
+  "dominio": "highlighttherapeutics.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "ARTHEx Biotech",
+  "dominio": "arthexbiotech.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Corify Care",
+  "dominio": "corify.es",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Pharmacelera",
+  "dominio": "pharmacelera.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Chemotargets",
+  "dominio": "chemotargets.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "ZeClinics",
+  "dominio": "zeclinics.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Exheus",
+  "dominio": "exheus.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "LactApp",
+  "dominio": "lactapp.es",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "WOOM",
+  "dominio": "woomfertility.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Medicsen",
+  "dominio": "medicsen.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Insulcloud",
+  "dominio": "insulcloud.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "SocialDiabetes",
+  "dominio": "socialdiabetes.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "ADmit Therapeutics",
+  "dominio": "admit-therapeutics.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Sense4Care",
+  "dominio": "sense4care.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "MJN Neuro",
+  "dominio": "mjn.cat",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Rithmi",
+  "dominio": "rithmi.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "MeetingDoctors",
+  "dominio": "meetingdoctors.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Abi Global Health",
+  "dominio": "abi.ai",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Impress",
+  "dominio": "smile2impress.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "teamtailor_custom",
+  "slug": "careers.smile2impress.com",
+  "candidatos": [
+   "linkedin:impress-orthodontics",
+   "teamtailor_custom:careers.smile2impress.com"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Trialing",
+  "dominio": "trialing.org",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "MedBioinformatics",
+  "dominio": "medbioinformatics.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Aizon",
+  "dominio": "aizon.ai",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "lever",
+  "slug": "aizon",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "dominio en ofertas"
+ },
+ {
+  "nombre": "Ubikare",
+  "dominio": "ubikare.io",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Aiudo",
+  "dominio": "aiudo.es",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Cuidum",
+  "dominio": "cuidum.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Wayalia",
+  "dominio": "wayalia.es",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Senniors",
+  "dominio": "senniors.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Depencare",
+  "dominio": "depencare.com",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Pensium",
+  "dominio": "pensium.es",
+  "pais": "ES",
+  "sectores": [
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Kuvu",
+  "dominio": "kuvu.eu",
+  "pais": "ES",
+  "sectores": [
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Life Length",
+  "dominio": "lifelength.com",
+  "pais": "ES",
+  "sectores": [
+   "longevidad",
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Neolife",
+  "dominio": "neolifesalud.com",
+  "pais": "ES",
+  "sectores": [
+   "longevidad",
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null,
+  "validacion": "nombre del portal: Neolife"
+ },
+ {
+  "nombre": "Melio",
+  "dominio": "melio.es",
+  "pais": "ES",
+  "sectores": [
+   "salud",
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Savia",
+  "dominio": "saludsavia.com",
+  "pais": "ES",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Sherpa.ai",
+  "dominio": "sherpa.ai",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null,
+  "validacion": "nombre del portal: sherpa°"
+ },
+ {
+  "nombre": "Clarity AI",
+  "dominio": "clarity.ai",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [
+   "SoftBank Vision Fund",
+   "BlackRock"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "workable",
+  "slug": "clarity-ai",
+  "candidatos": [
+   "workable:clarity-ai"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Maisa",
+  "dominio": "maisa.ai",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [
+   "Creandum",
+   "NFX",
+   "Village Global"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Luzia",
+  "dominio": "luzia.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [
+   "Khosla Ventures",
+   "Monashees",
+   "Prosus Ventures"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "teamtailor",
+  "slug": "luzia",
+  "candidatos": [
+   "teamtailor:luzia"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Invofox",
+  "dominio": "invofox.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [
+   "Y Combinator"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Freepik",
+  "dominio": "freepik.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [
+   "EQT"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "teamtailor_custom",
+  "slug": "jobs.magnific.com",
+  "candidatos": [
+   "teamtailor_custom:jobs.magnific.com"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Inbenta",
+  "dominio": "inbenta.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "CARTO",
+  "dominio": "carto.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [
+   "Insight Partners",
+   "Accel"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "pinpoint",
+  "slug": "carto",
+  "candidatos": [
+   "pinpoint:carto"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Graphext",
+  "dominio": "graphext.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Erudit",
+  "dominio": "erudit.ai",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Correcto",
+  "dominio": "correcto.es",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "BigML",
+  "dominio": "bigml.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Pangeanic",
+  "dominio": "pangeanic.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "sesame",
+  "slug": "pangeanic",
+  "candidatos": [
+   "sesame:pangeanic"
+  ],
+  "origen": null
+ },
+ {
+  "nombre": "Seedtag",
+  "dominio": "seedtag.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [
+   "Advent International"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "teamtailor",
+  "slug": "career",
+  "candidatos": [
+   "teamtailor:career",
+   "teamtailor:trust",
+   "teamtailor_custom:jobs.seedtag.com"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Galtea",
+  "dominio": "galtea.ai",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Barbara",
+  "dominio": "barbara.tech",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Bdeo",
+  "dominio": "bdeo.io",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "RavenPack",
+  "dominio": "ravenpack.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "teamtailor",
+  "slug": "ravenpack",
+  "candidatos": [
+   "teamtailor:ravenpack"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Harmonix",
+  "dominio": "harmonix.ai",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Happy Scribe",
+  "dominio": "happyscribe.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "ashby",
+  "slug": "happyscribe.com",
+  "candidatos": [
+   "ashby:happyscribe.com"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Nextmol",
+  "dominio": "nextmol.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Qbeast",
+  "dominio": "qbeast.io",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "factorial",
+  "slug": "qbeast",
+  "candidatos": [
+   "factorial:qbeast"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Tinybird",
+  "dominio": "tinybird.co",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "lever",
+  "slug": "tinybird",
+  "candidatos": [
+   "lever:tinybird"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Factorial",
+  "dominio": "factorialhr.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "factorial",
+  "slug": "apidoc",
+  "candidatos": [
+   "factorial:apidoc",
+   "factorial:labs"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Cabify",
+  "dominio": "cabify.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "greenhouse",
+  "slug": "cabify",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "dominio en ofertas"
+ },
+ {
+  "nombre": "Typeform",
+  "dominio": "typeform.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "greenhouse",
+  "slug": "typeform",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "nombre del portal: Typeform"
+ },
+ {
+  "nombre": "Travelperk",
+  "dominio": "travelperk.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "workable",
+  "slug": "travelperk",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "nombre del portal: TravelPerk"
+ },
+ {
+  "nombre": "Stratio",
+  "dominio": "stratio.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null,
+  "validacion": "nombre del portal: Stratio Automotive"
+ },
+ {
+  "nombre": "Devo",
+  "dominio": "devo.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "jobvite",
+  "slug": "__assets__",
+  "candidatos": [
+   "jobvite:__assets__"
+  ],
+  "origen": null
+ },
+ {
+  "nombre": "Voicemod",
+  "dominio": "voicemod.net",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "ashby",
+  "slug": "voicemod",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "dominio en ofertas"
+ },
+ {
+  "nombre": "Odilo",
+  "dominio": "odilo.us",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Smartick",
+  "dominio": "smartick.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Lingokids",
+  "dominio": "lingokids.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "teamtailor_custom",
+  "slug": "jobs.lingokids.com",
+  "candidatos": [
+   "teamtailor_custom:jobs.lingokids.com"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Genially",
+  "dominio": "genially.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Wallapop",
+  "dominio": "wallapop.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "greenhouse",
+  "slug": "wallapop",
+  "candidatos": [
+   "greenhouse:wallapop"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Jobandtalent",
+  "dominio": "jobandtalent.com",
+  "pais": "ES",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "lever",
+  "slug": "jobandtalent",
+  "candidatos": [
+   "lever:jobandtalent"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Multiverse Computing",
+  "dominio": "multiversecomputing.com",
+  "pais": "ES",
+  "sectores": [
+   "quantum",
+   "ia"
+  ],
+  "inversores": [
+   "Bullhound Capital",
+   "SETT",
+   "HP Tech Ventures"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "teamtailor",
+  "slug": "multiversecomputing",
+  "candidatos": [
+   "teamtailor:multiversecomputing"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Qilimanjaro Quantum Tech",
+  "dominio": "qilimanjaro.tech",
+  "pais": "ES",
+  "sectores": [
+   "quantum"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Quside",
+  "dominio": "quside.com",
+  "pais": "ES",
+  "sectores": [
+   "quantum"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "LuxQuanta",
+  "dominio": "luxquanta.com",
+  "pais": "ES",
+  "sectores": [
+   "quantum"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Inspiration-Q",
+  "dominio": "inspiration-q.com",
+  "pais": "ES",
+  "sectores": [
+   "quantum"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Qcentroid",
+  "dominio": "qcentroid.xyz",
+  "pais": "ES",
+  "sectores": [
+   "quantum"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Quantum Mads",
+  "dominio": "quantum-mads.com",
+  "pais": "ES",
+  "sectores": [
+   "quantum"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "iPronics",
+  "dominio": "ipronics.com",
+  "pais": "ES",
+  "sectores": [
+   "quantum"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "sesame",
+  "slug": "ipronicsprogrammablephotonicssl",
+  "candidatos": [
+   "sesame:ipronicsprogrammablephotonicssl"
+  ],
+  "origen": null
+ },
+ {
+  "nombre": "Sword Health",
+  "dominio": "swordhealth.com",
+  "pais": "PT",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [
+   "Khosla Ventures",
+   "General Catalyst",
+   "Founders Fund"
+  ],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": "greenhouse",
+  "slug": "swordhealth",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "nombre del portal: Sword"
+ },
+ {
+  "nombre": "Feedzai",
+  "dominio": "feedzai.com",
+  "pais": "PT",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [
+   "KKR",
+   "Sapphire Ventures"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "greenhouse",
+  "slug": "feedzai",
+  "candidatos": [
+   "greenhouse:feedzai"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Defined.ai",
+  "dominio": "defined.ai",
+  "pais": "PT",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Sensei",
+  "dominio": "sensei.tech",
+  "pais": "PT",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null,
+  "validacion": "nombre del portal: Sensei Wellness Holdings Inc.,"
+ },
+ {
+  "nombre": "knok",
+  "dominio": "knokcare.com",
+  "pais": "PT",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "workable",
+  "slug": "knok",
+  "candidatos": [
+   "workable:knok"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "UpHill",
+  "dominio": "uphillhealth.com",
+  "pais": "PT",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "bamboohr",
+  "slug": "uphill",
+  "candidatos": [
+   "bamboohr:uphill"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Tonic App",
+  "dominio": "tonicapp.io",
+  "pais": "PT",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "smartrecruiters",
+  "slug": "tonicapp",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "nombre del portal: Tonic App"
+ },
+ {
+  "nombre": "PeekMed",
+  "dominio": "peekmed.com",
+  "pais": "PT",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "iLoF",
+  "dominio": "ilof.tech",
+  "pais": "PT",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "smartrecruiters",
+  "slug": "ILoF-IntelligentLabOnFiber",
+  "candidatos": [
+   "smartrecruiters:ILoF-IntelligentLabOnFiber"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Nu-Rise",
+  "dominio": "nu-rise.pt",
+  "pais": "PT",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Smartex",
+  "dominio": "smartex.ai",
+  "pais": "PT",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Talkdesk",
+  "dominio": "talkdesk.com",
+  "pais": "PT",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "greenhouse",
+  "slug": "talkdesk2",
+  "candidatos": [
+   "greenhouse:talkdesk2"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Didimo",
+  "dominio": "didimo.co",
+  "pais": "PT",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Promptly Health",
+  "dominio": "promptlyhealth.com",
+  "pais": "PT",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Virtuleap",
+  "dominio": "virtuleap.com",
+  "pais": "PT",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Clynx",
+  "dominio": "clynx.io",
+  "pais": "PT",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Sioslife",
+  "dominio": "sioslife.com",
+  "pais": "PT",
+  "sectores": [
+   "longevidad"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Amplemarket",
+  "dominio": "amplemarket.com",
+  "pais": "PT",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "greenhouse",
+  "slug": "amplemarket",
+  "candidatos": [
+   "greenhouse:amplemarket"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Inductiva",
+  "dominio": "inductiva.ai",
+  "pais": "PT",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Unbabel",
+  "dominio": "unbabel.com",
+  "pais": "PT",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "OutSystems",
+  "dominio": "outsystems.com",
+  "pais": "PT",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Alice",
+  "dominio": "alice.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [
+   "SoftBank",
+   "Kaszek",
+   "ThornTree Capital"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "inhire",
+  "slug": "alice",
+  "candidatos": [
+   "inhire:alice"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Sami",
+  "dominio": "samisaude.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [
+   "Valor Capital Group",
+   "monashees",
+   "Redpoint eventures"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "gupy",
+  "slug": "oisami",
+  "candidatos": [
+   "gupy:oisami"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Conexa Saúde",
+  "dominio": "conexasaude.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [
+   "General Atlantic"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "gupy",
+  "slug": "conexasaude",
+  "candidatos": [
+   "gupy:conexasaude"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Memed",
+  "dominio": "memed.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "gupy",
+  "slug": "memed",
+  "candidatos": [
+   "gupy:memed"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Pipo Saúde",
+  "dominio": "piposaude.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [
+   "Thrive Capital",
+   "monashees",
+   "Kaszek"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "inhire",
+  "slug": "piposaude",
+  "candidatos": [
+   "inhire:piposaude"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Nilo Saúde",
+  "dominio": "nilosaude.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "linkedin",
+  "slug": "nilo-saude",
+  "candidatos": [
+   "linkedin:nilo-saude"
+  ],
+  "origen": null
+ },
+ {
+  "nombre": "dr.consulta",
+  "dominio": "drconsulta.com",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": "gupy",
+  "slug": "drconsulta",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "dominio en ofertas"
+ },
+ {
+  "nombre": "Vittude",
+  "dominio": "vittude.com",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Beep Saúde",
+  "dominio": "beepsaude.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "gupy",
+  "slug": "beepsaude",
+  "candidatos": [
+   "gupy:beepsaude"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Labi Exames",
+  "dominio": "labiexames.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Mevo",
+  "dominio": "mevosaude.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Laura",
+  "dominio": "laura-br.com",
+  "pais": "BR",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "NeuralMed",
+  "dominio": "neuralmed.ai",
+  "pais": "BR",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Carefy",
+  "dominio": "carefy.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Portal Telemedicina",
+  "dominio": "portaltelemedicina.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "3778",
+  "dominio": "3778.care",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Starbem",
+  "dominio": "starbem.app",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "inhire",
+  "slug": "starbem",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "nombre del portal"
+ },
+ {
+  "nombre": "Oya Care",
+  "dominio": "oya.care",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Theia",
+  "dominio": "theia.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Wellhub (Gympass)",
+  "dominio": "wellhub.com",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [
+   "SoftBank",
+   "General Atlantic",
+   "Kaszek"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "greenhouse",
+  "slug": "gympass",
+  "candidatos": [],
+  "origen": "manual",
+  "validacion": "nombre del portal: Wellhub"
+ },
+ {
+  "nombre": "Cíngulo",
+  "dominio": "cingulo.com",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Hilab",
+  "dominio": "hilab.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "gupy",
+  "slug": "hilab",
+  "candidatos": [
+   "gupy:hilab"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Clude Saúde",
+  "dominio": "cludesaude.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Salú",
+  "dominio": "salu.com.vc",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Neomed",
+  "dominio": "neomed.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Huna",
+  "dominio": "huna-ai.com",
+  "pais": "BR",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Munai",
+  "dominio": "munai.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Voa Health",
+  "dominio": "voa.health",
+  "pais": "BR",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Leve Saúde",
+  "dominio": "levesaude.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "gupy",
+  "slug": "levesaude",
+  "candidatos": [
+   "gupy:levesaude"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Klivo",
+  "dominio": "klivo.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Mendelics",
+  "dominio": "mendelics.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "gupy",
+  "slug": "mendelics",
+  "candidatos": [
+   "gupy:mendelics"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "gen-t",
+  "dominio": "gen-t.science",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Livance",
+  "dominio": "livance.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "gupy",
+  "slug": "livance",
+  "candidatos": [
+   "gupy:livance"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Tivita",
+  "dominio": "tivita.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": "ashby",
+  "slug": "tivita",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "nombre del portal: Tivita"
+ },
+ {
+  "nombre": "Carecode",
+  "dominio": "carecode.ai",
+  "pais": "BR",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Zenklub",
+  "dominio": "zenklub.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "breezy",
+  "slug": "zenklub",
+  "candidatos": [
+   "breezy:zenklub"
+  ],
+  "origen": null
+ },
+ {
+  "nombre": "iClinic",
+  "dominio": "iclinic.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [
+   "gupy:afya"
+  ],
+  "origen": null
+ },
+ {
+  "nombre": "Amigo Tech",
+  "dominio": "amigotech.com.br",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "inhire",
+  "slug": "amigotech",
+  "candidatos": [
+   "inhire:amigotech"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Pixeon",
+  "dominio": "pixeon.com",
+  "pais": "BR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "gupy",
+  "slug": "vemprapixeon",
+  "candidatos": [
+   "gupy:vemprapixeon"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Tractian",
+  "dominio": "tractian.com",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [
+   "General Catalyst",
+   "Next47",
+   "Sapphire Ventures"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "inhire",
+  "slug": "tractian",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "nombre del portal"
+ },
+ {
+  "nombre": "Blip",
+  "dominio": "blip.ai",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [
+   "Warburg Pincus",
+   "SoftBank"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "greenhouse",
+  "slug": "blip-global",
+  "candidatos": [
+   "greenhouse:blip",
+   "greenhouse:blip-global"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Kunumi",
+  "dominio": "kunumi.com",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "greenhouse",
+  "slug": "kunumi",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "dominio en ofertas"
+ },
+ {
+  "nombre": "Maritaca AI",
+  "dominio": "maritaca.ai",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "NeoSpace",
+  "dominio": "neospace.ai",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Cromai",
+  "dominio": "cromai.com",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Birdie",
+  "dominio": "birdie.ai",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null,
+  "validacion": "nombre del portal: Birdie"
+ },
+ {
+  "nombre": "Looqbox",
+  "dominio": "looqbox.com",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "gupy",
+  "slug": "looqbox",
+  "candidatos": [
+   "gupy:looqbox"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Cortex",
+  "dominio": "cortex-intelligence.com",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "gupy",
+  "slug": "cortex",
+  "candidatos": [
+   "gupy:cortex"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Lexter.ai",
+  "dominio": "lexter.ai",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Abstra",
+  "dominio": "abstra.io",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Gabriel",
+  "dominio": "gabriel.com.br",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "inhire",
+  "slug": "gabriel",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "nombre del portal"
+ },
+ {
+  "nombre": "Tako",
+  "dominio": "tako.ai",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "ashby",
+  "slug": "tako",
+  "candidatos": [],
+  "origen": "manual",
+  "validacion": "web del portal: tako.ai"
+ },
+ {
+  "nombre": "CloudWalk",
+  "dominio": "cloudwalk.io",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Nubank",
+  "dominio": "nubank.com.br",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "ashby",
+  "slug": "nubank",
+  "candidatos": [
+   "ashby:nubank"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Loft",
+  "dominio": "loft.com.br",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "teamtailor",
+  "slug": "loft",
+  "candidatos": [
+   "teamtailor:career",
+   "teamtailor:loft",
+   "teamtailor:trust"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "QuintoAndar",
+  "dominio": "quintoandar.com.br",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "greenhouse",
+  "slug": "quintoandar",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "dominio en ofertas"
+ },
+ {
+  "nombre": "iFood",
+  "dominio": "ifood.com.br",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Semantix",
+  "dominio": "semantix.ai",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "inhire",
+  "slug": "carreiras-semantix",
+  "candidatos": [
+   "inhire:carreiras-semantix"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Zenvia",
+  "dominio": "zenvia.com",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "gupy",
+  "slug": "zenvia",
+  "candidatos": [
+   "gupy:zenvia"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Neurotech",
+  "dominio": "neurotech.com.br",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Datarisk",
+  "dominio": "datarisk.io",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "quickin",
+  "slug": "datarisk",
+  "candidatos": [
+   "quickin:datarisk"
+  ],
+  "origen": null
+ },
+ {
+  "nombre": "Nuveo",
+  "dominio": "nuveo.ai",
+  "pais": "BR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "linkedin",
+  "slug": "nuveo",
+  "candidatos": [
+   "linkedin:nuveo"
+  ],
+  "origen": null
+ },
+ {
+  "nombre": "Dobslit",
+  "dominio": "dobslit.com",
+  "pais": "BR",
+  "sectores": [
+   "quantum"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Sofía",
+  "dominio": "sofiasalud.com",
+  "pais": "MX",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [
+   "Kaszek",
+   "Index Ventures"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Clivi",
+  "dominio": "clivi.com.mx",
+  "pais": "MX",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Zenda.la",
+  "dominio": "zenda.la",
+  "pais": "MX",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Plenna",
+  "dominio": "plenna.com",
+  "pais": "MX",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Yana",
+  "dominio": "yana.ai",
+  "pais": "MX",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Terapify",
+  "dominio": "terapify.com",
+  "pais": "MX",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "bamboohr",
+  "slug": "terapify",
+  "candidatos": [
+   "bamboohr:terapify"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Prixz",
+  "dominio": "prixz.com",
+  "pais": "MX",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Welbe Care",
+  "dominio": "welbe.care",
+  "pais": "MX",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Momentu",
+  "dominio": "momentu.co",
+  "pais": "MX",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Eden",
+  "dominio": "edenmed.com",
+  "pais": "MX",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Ecaresoft",
+  "dominio": "ecaresoft.com",
+  "pais": "MX",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Vitau",
+  "dominio": "vitau.mx",
+  "pais": "MX",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "salauno",
+  "dominio": "salauno.com.mx",
+  "pais": "MX",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Clínicas del Azúcar",
+  "dominio": "clinicasdelazucar.com",
+  "pais": "MX",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Yalo",
+  "dominio": "yalo.com",
+  "pais": "MX",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [
+   "B Capital Group"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Kavak",
+  "dominio": "kavak.com",
+  "pais": "MX",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "lever",
+  "slug": "kavak",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "dominio en ofertas"
+ },
+ {
+  "nombre": "Clip",
+  "dominio": "clip.mx",
+  "pais": "MX",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "bamboohr",
+  "slug": "payclip",
+  "candidatos": [
+   "bamboohr:payclip",
+   "linkedin:payclip"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Konfío",
+  "dominio": "konfio.mx",
+  "pais": "MX",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "bamboohr",
+  "slug": "konfio",
+  "candidatos": [
+   "bamboohr:konfio",
+   "bamboohr:staticfe"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Bitso",
+  "dominio": "bitso.com",
+  "pais": "MX",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "bamboohr",
+  "slug": "bitso",
+  "candidatos": [
+   "bamboohr:bitso"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Mendel",
+  "dominio": "mendel.com",
+  "pais": "MX",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null,
+  "validacion": "nombre del portal: Mendel.ai"
+ },
+ {
+  "nombre": "Nowports",
+  "dominio": "nowports.com",
+  "pais": "MX",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Huli",
+  "dominio": "hulihealth.com",
+  "pais": "CR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "1DOC3",
+  "dominio": "1doc3.com",
+  "pais": "CO",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Truora",
+  "dominio": "truora.com",
+  "pais": "CO",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Farmalisto",
+  "dominio": "farmalisto.com.co",
+  "pais": "CO",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Vozy",
+  "dominio": "vozy.co",
+  "pais": "CO",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Selia",
+  "dominio": "selia.co",
+  "pais": "CO",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Arkangel AI",
+  "dominio": "arkangel.ai",
+  "pais": "CO",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Bive",
+  "dominio": "bive.co",
+  "pais": "CO",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Doc-Doc",
+  "dominio": "doc-doc.com",
+  "pais": "CO",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Treble.ai",
+  "dominio": "treble.ai",
+  "pais": "CO",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Dapta",
+  "dominio": "dapta.ai",
+  "pais": "CO",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Zapia",
+  "dominio": "zapia.com",
+  "pais": "CO",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Rappi",
+  "dominio": "rappi.com",
+  "pais": "CO",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "workday",
+  "slug": "rappi.wd12.myworkdayjobs.com/es/Rappi_jobs",
+  "candidatos": [
+   "workday:rappi.wd12.myworkdayjobs.com/es/Rappi_jobs"
+  ],
+  "origen": null
+ },
+ {
+  "nombre": "Simetrik",
+  "dominio": "simetrik.com",
+  "pais": "CO",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "ashby",
+  "slug": "simetrik",
+  "candidatos": [
+   "ashby:simetrik"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Habi",
+  "dominio": "habi.co",
+  "pais": "CO",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Addi",
+  "dominio": "addi.com",
+  "pais": "CO",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "ashby",
+  "slug": "addi",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "dominio en ofertas"
+ },
+ {
+  "nombre": "Platzi",
+  "dominio": "platzi.com",
+  "pais": "CO",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "workable",
+  "slug": "platzi",
+  "candidatos": [
+   "workable:platzi"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Osana Salud",
+  "dominio": "osanasalud.com",
+  "pais": "AR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [
+   "General Catalyst",
+   "Quiet Capital"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Mamotest",
+  "dominio": "mamotest.com",
+  "pais": "AR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "ÜMA Salud",
+  "dominio": "umasalud.com",
+  "pais": "AR",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Aivo",
+  "dominio": "aivo.co",
+  "pais": "AR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "bamboohr",
+  "slug": "engageware",
+  "candidatos": [
+   "bamboohr:engageware",
+   "bamboohr:staticfe"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Botmaker",
+  "dominio": "botmaker.com",
+  "pais": "AR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Entelai",
+  "dominio": "entelai.com",
+  "pais": "AR",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Stämm",
+  "dominio": "stamm.bio",
+  "pais": "AR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "bamboohr",
+  "slug": "stammbio",
+  "candidatos": [
+   "bamboohr:stammbio",
+   "bamboohr:staticfe"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Nubimetrics",
+  "dominio": "nubimetrics.com",
+  "pais": "AR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Llamando al Doctor",
+  "dominio": "llamandoaldoctor.com",
+  "pais": "AR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "DrApp",
+  "dominio": "drapp.la",
+  "pais": "AR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Wiri Salud",
+  "dominio": "wiri.la",
+  "pais": "AR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Alephee",
+  "dominio": "alephee.com",
+  "pais": "AR",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Darwin AI",
+  "dominio": "getdarwin.ai",
+  "pais": "AR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "workable",
+  "slug": "darwin-ai",
+  "candidatos": [
+   "workable:darwin-ai"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Ualá",
+  "dominio": "uala.com.ar",
+  "pais": "AR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Satellogic",
+  "dominio": "satellogic.com",
+  "pais": "AR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "bamboohr",
+  "slug": "satellogic",
+  "candidatos": [
+   "bamboohr:satellogic"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Pomelo",
+  "dominio": "pomelo.la",
+  "pais": "AR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Tiendanube",
+  "dominio": "tiendanube.com",
+  "pais": "AR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "inhire",
+  "slug": "nuvemshop-tiendanube",
+  "candidatos": [
+   "inhire:nuvemshop-tiendanube"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Humand",
+  "dominio": "humand.co",
+  "pais": "AR",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "teamtailor_custom",
+  "slug": "careers.humand.co",
+  "candidatos": [
+   "teamtailor_custom:careers.humand.co"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Betterfly",
+  "dominio": "betterfly.com",
+  "pais": "CL",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [
+   "QED Investors",
+   "DST Global",
+   "Glade Brook Capital"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "teamtailor_custom",
+  "slug": "careers.betterfly.com",
+  "candidatos": [
+   "teamtailor_custom:careers.betterfly.com"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Examedi",
+  "dominio": "examedi.com",
+  "pais": "CL",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [
+   "Y Combinator",
+   "General Catalyst"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "NotCo",
+  "dominio": "notco.com",
+  "pais": "CL",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [
+   "Bezos Expeditions",
+   "Tiger Global",
+   "L Catterton"
+  ],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": "linkedin",
+  "slug": "the-not-co-",
+  "candidatos": [
+   "linkedin:the-not-co-"
+  ],
+  "origen": null
+ },
+ {
+  "nombre": "Cero.ai",
+  "dominio": "cero.ai",
+  "pais": "CL",
+  "sectores": [
+   "salud",
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Medismart",
+  "dominio": "medismart.live",
+  "pais": "CL",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Keirón",
+  "dominio": "keironapp.com",
+  "pais": "CL",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Vambe",
+  "dominio": "vambe.ai",
+  "pais": "CL",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Levita Magnetics",
+  "dominio": "levita.com",
+  "pais": "CL",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Yapp",
+  "dominio": "yapp.cl",
+  "pais": "CL",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Zippedi",
+  "dominio": "zippedi.com",
+  "pais": "CL",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Odd Industries",
+  "dominio": "odd.co",
+  "pais": "CL",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Adereso",
+  "dominio": "adere.so",
+  "pais": "CL",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Rocketbot",
+  "dominio": "rocketbot.com",
+  "pais": "CL",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Buk",
+  "dominio": "buk.cl",
+  "pais": "CL",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Fintual",
+  "dominio": "fintual.cl",
+  "pais": "CL",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "lever",
+  "slug": "fintual",
+  "candidatos": [
+   "lever:fintual"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Xepelin",
+  "dominio": "xepelin.com",
+  "pais": "CL",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "lever",
+  "slug": "xepelin",
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "nombre o dominio en ofertas"
+ },
+ {
+  "nombre": "Toku",
+  "dominio": "trytoku.com",
+  "pais": "CL",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "ashby",
+  "slug": "Toku",
+  "candidatos": [
+   "ashby:Toku",
+   "ashby:toku"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Quantum South",
+  "dominio": "quantum-south.com",
+  "pais": "UY",
+  "sectores": [
+   "quantum"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Tryolabs",
+  "dominio": "tryolabs.com",
+  "pais": "UY",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Marvik",
+  "dominio": "marvik.ai",
+  "pais": "UY",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "dLocal",
+  "dominio": "dlocal.com",
+  "pais": "UY",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": "lever",
+  "slug": "company",
+  "candidatos": [
+   "lever:company"
+  ],
+  "origen": "web"
+ },
+ {
+  "nombre": "Doktuz",
+  "dominio": "doktuz.com",
+  "pais": "PE",
+  "sectores": [
+   "salud"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Crehana",
+  "dominio": "crehana.com",
+  "pais": "PE",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Jelou",
+  "dominio": "jelou.ai",
+  "pais": "EC",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "todo",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ },
+ {
+  "nombre": "Kushki",
+  "dominio": "kushki.com",
+  "pais": "EC",
+  "sectores": [
+   "ia"
+  ],
+  "inversores": [],
+  "modo": "filtro",
+  "web_ok": true,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
+ }
+]

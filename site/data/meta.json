@@ -1,0 +1,84 @@
+{
+ "actualizado": "2026-12-01",
+ "vacantes": 724,
+ "empresas_semilla": 297,
+ "empresas_rastreables": 88,
+ "empresas_con_vacantes": 59,
+ "nuevas": 0,
+ "cerradas_desde_ultimo": 0,
+ "por_region": {
+  "Iberia": 244,
+  "Otros": 211,
+  "LATAM": 289
+ },
+ "por_pais": {
+  "BR": 249,
+  "ES": 199,
+  "EU": 138,
+  "US": 62,
+  "PT": 46,
+  "MX": 20,
+  "UK": 19,
+  "CO": 8,
+  "LATAM": 8,
+  "CL": 7,
+  "AR": 4
+ },
+ "por_sector": {
+  "salud": 529,
+  "ia": 229,
+  "quantum": 11,
+  "longevidad": 40
+ },
+ "por_familia": {
+  "Clínico y sanitario": 178,
+  "Ventas": 120,
+  "Datos e IA": 102,
+  "Operaciones": 80,
+  "Ingeniería": 79,
+  "Otros": 41,
+  "Atención al cliente": 29,
+  "Marketing": 27,
+  "Personas": 20,
+  "Producto": 19,
+  "Finanzas y legal": 18,
+  "Ciencia e I+D": 6,
+  "Diseño": 5
+ },
+ "por_nivel": {
+  "Mid": 455,
+  "Senior": 83,
+  "Lead / Manager": 70,
+  "Junior": 38,
+  "Head / Director": 33,
+  "Principal / Staff": 26,
+  "Prácticas": 17,
+  "Dirección": 2
+ },
+ "remotas": 170,
+ "con_salario": 44,
+ "por_ats": {
+  "gupy": 13,
+  "greenhouse": 12,
+  "ashby": 9,
+  "workable": 8,
+  "bamboohr": 8,
+  "inhire": 8,
+  "teamtailor": 7,
+  "lever": 7,
+  "teamtailor_custom": 6,
+  "factorial": 4,
+  "personio": 3,
+  "smartrecruiters": 2,
+  "pinpoint": 1
+ },
+ "errores": [],
+ "portales_inactivos": [
+  "Qbeast",
+  "Sami",
+  "Hilab",
+  "Livance",
+  "Terapify",
+  "Clip"
+ ]
+}
