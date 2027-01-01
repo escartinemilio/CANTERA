@@ -188,12 +188,10 @@
   ],
   "modo": "todo",
   "web_ok": true,
-  "ats": "factorial",
-  "slug": "tucuvipeople",
-  "candidatos": [
-   "factorial:tucuvipeople"
-  ],
-  "origen": "web"
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
  },
  {
   "nombre": "Methinks AI",
@@ -295,7 +293,7 @@
   "slug": null,
   "candidatos": [],
   "origen": null,
-  "validacion": "nombre del portal: Splice"
+  "excluido_guess": true
  },
  {
   "nombre": "Integra Therapeutics",
@@ -466,7 +464,7 @@
   ],
   "inversores": [],
   "modo": "todo",
-  "web_ok": false,
+  "web_ok": true,
   "ats": null,
   "slug": null,
   "candidatos": [],
@@ -665,7 +663,7 @@
   ],
   "inversores": [],
   "modo": "todo",
-  "web_ok": false,
+  "web_ok": true,
   "ats": null,
   "slug": null,
   "candidatos": [],
@@ -680,7 +678,7 @@
   ],
   "inversores": [],
   "modo": "todo",
-  "web_ok": true,
+  "web_ok": false,
   "ats": null,
   "slug": null,
   "candidatos": [],
@@ -975,7 +973,7 @@
   ],
   "inversores": [],
   "modo": "todo",
-  "web_ok": true,
+  "web_ok": false,
   "ats": null,
   "slug": null,
   "candidatos": [],
@@ -1386,7 +1384,7 @@
   "slug": null,
   "candidatos": [],
   "origen": null,
-  "validacion": "nombre del portal: Neolife"
+  "excluido_guess": true
  },
  {
   "nombre": "Melio",
@@ -1432,8 +1430,7 @@
   "ats": null,
   "slug": null,
   "candidatos": [],
-  "origen": null,
-  "validacion": "nombre del portal: sherpa°"
+  "origen": null
  },
  {
   "nombre": "Clarity AI",
@@ -1575,7 +1572,7 @@
   ],
   "inversores": [],
   "modo": "todo",
-  "web_ok": true,
+  "web_ok": false,
   "ats": null,
   "slug": null,
   "candidatos": [],
@@ -1867,11 +1864,10 @@
   "inversores": [],
   "modo": "filtro",
   "web_ok": true,
-  "ats": "workable",
-  "slug": "travelperk",
+  "ats": null,
+  "slug": null,
   "candidatos": [],
-  "origen": "adivinado",
-  "validacion": "nombre del portal: TravelPerk"
+  "origen": null
  },
  {
   "nombre": "Stratio",
@@ -1887,7 +1883,7 @@
   "slug": null,
   "candidatos": [],
   "origen": null,
-  "validacion": "nombre del portal: Stratio Automotive"
+  "excluido_guess": true
  },
  {
   "nombre": "Devo",
@@ -1899,11 +1895,9 @@
   "inversores": [],
   "modo": "filtro",
   "web_ok": true,
-  "ats": "jobvite",
-  "slug": "__assets__",
-  "candidatos": [
-   "jobvite:__assets__"
-  ],
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
   "origen": null
  },
  {
@@ -1916,11 +1910,10 @@
   "inversores": [],
   "modo": "todo",
   "web_ok": true,
-  "ats": "ashby",
-  "slug": "voicemod",
+  "ats": null,
+  "slug": null,
   "candidatos": [],
-  "origen": "adivinado",
-  "validacion": "dominio en ofertas"
+  "origen": null
  },
  {
   "nombre": "Odilo",
@@ -1993,13 +1986,12 @@
   ],
   "inversores": [],
   "modo": "filtro",
-  "web_ok": true,
+  "web_ok": false,
   "ats": "greenhouse",
   "slug": "wallapop",
-  "candidatos": [
-   "greenhouse:wallapop"
-  ],
-  "origen": "web"
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "nombre del portal: Wallapop"
  },
  {
   "nombre": "Jobandtalent",
@@ -2217,7 +2209,7 @@
   "slug": null,
   "candidatos": [],
   "origen": null,
-  "validacion": "nombre del portal: Sensei Wellness Holdings Inc.,"
+  "excluido_guess": true
  },
  {
   "nombre": "knok",
@@ -2451,7 +2443,7 @@
   ],
   "inversores": [],
   "modo": "todo",
-  "web_ok": false,
+  "web_ok": true,
   "ats": null,
   "slug": null,
   "candidatos": [],
@@ -2560,10 +2552,9 @@
   "web_ok": true,
   "ats": "gupy",
   "slug": "memed",
-  "candidatos": [
-   "gupy:memed"
-  ],
-  "origen": "web"
+  "candidatos": [],
+  "origen": "adivinado",
+  "validacion": "dominio en ofertas"
  },
  {
   "nombre": "Pipo Saúde",
@@ -2769,11 +2760,10 @@
   "inversores": [],
   "modo": "todo",
   "web_ok": true,
-  "ats": "inhire",
-  "slug": "starbem",
+  "ats": null,
+  "slug": null,
   "candidatos": [],
-  "origen": "adivinado",
-  "validacion": "nombre del portal"
+  "origen": null
  },
  {
   "nombre": "Oya Care",
@@ -2819,11 +2809,10 @@
   ],
   "modo": "todo",
   "web_ok": true,
-  "ats": "greenhouse",
-  "slug": "gympass",
+  "ats": null,
+  "slug": null,
   "candidatos": [],
-  "origen": "manual",
-  "validacion": "nombre del portal: Wellhub"
+  "origen": null
  },
  {
   "nombre": "Cíngulo",
@@ -3041,11 +3030,10 @@
   "inversores": [],
   "modo": "todo",
   "web_ok": false,
-  "ats": "ashby",
-  "slug": "tivita",
+  "ats": null,
+  "slug": null,
   "candidatos": [],
-  "origen": "adivinado",
-  "validacion": "nombre del portal: Tivita"
+  "origen": null
  },
  {
   "nombre": "Carecode",
@@ -3095,7 +3083,8 @@
   "candidatos": [
    "gupy:afya"
   ],
-  "origen": null
+  "origen": null,
+  "excluido_guess": true
  },
  {
   "nombre": "Amigo Tech",
@@ -3145,11 +3134,10 @@
   ],
   "modo": "todo",
   "web_ok": true,
-  "ats": "inhire",
-  "slug": "tractian",
+  "ats": null,
+  "slug": null,
   "candidatos": [],
-  "origen": "adivinado",
-  "validacion": "nombre del portal"
+  "origen": null
  },
  {
   "nombre": "Blip",
@@ -3164,13 +3152,10 @@
   ],
   "modo": "todo",
   "web_ok": true,
-  "ats": "greenhouse",
-  "slug": "blip-global",
-  "candidatos": [
-   "greenhouse:blip",
-   "greenhouse:blip-global"
-  ],
-  "origen": "web"
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
  },
  {
   "nombre": "Kunumi",
@@ -3247,7 +3232,7 @@
   "slug": null,
   "candidatos": [],
   "origen": null,
-  "validacion": "nombre del portal: Birdie"
+  "excluido_guess": true
  },
  {
   "nombre": "Looqbox",
@@ -3262,9 +3247,10 @@
   "ats": "gupy",
   "slug": "looqbox",
   "candidatos": [
-   "gupy:looqbox"
+   "breezy:looqbox"
   ],
-  "origen": "web"
+  "origen": "adivinado",
+  "validacion": "dominio en ofertas"
  },
  {
   "nombre": "Cortex",
@@ -3323,11 +3309,10 @@
   "inversores": [],
   "modo": "todo",
   "web_ok": true,
-  "ats": "inhire",
-  "slug": "gabriel",
+  "ats": null,
+  "slug": null,
   "candidatos": [],
-  "origen": "adivinado",
-  "validacion": "nombre del portal"
+  "origen": null
  },
  {
   "nombre": "Tako",
@@ -3341,9 +3326,10 @@
   "web_ok": true,
   "ats": "ashby",
   "slug": "tako",
-  "candidatos": [],
-  "origen": "manual",
-  "validacion": "web del portal: tako.ai"
+  "candidatos": [
+   "ashby:tako"
+  ],
+  "origen": "web"
  },
  {
   "nombre": "CloudWalk",
@@ -3470,7 +3456,7 @@
   ],
   "inversores": [],
   "modo": "todo",
-  "web_ok": true,
+  "web_ok": false,
   "ats": null,
   "slug": null,
   "candidatos": [],
@@ -3613,13 +3599,11 @@
   ],
   "inversores": [],
   "modo": "todo",
-  "web_ok": true,
-  "ats": "bamboohr",
-  "slug": "terapify",
-  "candidatos": [
-   "bamboohr:terapify"
-  ],
-  "origen": "web"
+  "web_ok": false,
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
  },
  {
   "nombre": "Prixz",
@@ -3706,7 +3690,7 @@
   ],
   "inversores": [],
   "modo": "todo",
-  "web_ok": true,
+  "web_ok": false,
   "ats": null,
   "slug": null,
   "candidatos": [],
@@ -3768,7 +3752,7 @@
   ],
   "inversores": [],
   "modo": "filtro",
-  "web_ok": true,
+  "web_ok": false,
   "ats": "lever",
   "slug": "kavak",
   "candidatos": [],
@@ -3838,10 +3822,10 @@
   "inversores": [],
   "modo": "filtro",
   "web_ok": true,
-  "ats": null,
-  "slug": null,
+  "ats": "smartrecruiters",
+  "slug": "mendelai",
   "candidatos": [],
-  "origen": null,
+  "origen": "adivinado",
   "validacion": "nombre del portal: Mendel.ai"
  },
  {
@@ -3913,7 +3897,7 @@
   ],
   "inversores": [],
   "modo": "todo",
-  "web_ok": true,
+  "web_ok": false,
   "ats": null,
   "slug": null,
   "candidatos": [],
@@ -4053,7 +4037,8 @@
   "ats": "workday",
   "slug": "rappi.wd12.myworkdayjobs.com/es/Rappi_jobs",
   "candidatos": [
-   "workday:rappi.wd12.myworkdayjobs.com/es/Rappi_jobs"
+   "workday:rappi.wd12.myworkdayjobs.com/es/Rappi_jobs",
+   "workday:rappi.wd12.myworkdayjobs.com/es/Rappi_jobs/assets/logo"
   ],
   "origen": null
  },
@@ -4099,11 +4084,10 @@
   "inversores": [],
   "modo": "filtro",
   "web_ok": true,
-  "ats": "ashby",
-  "slug": "addi",
+  "ats": null,
+  "slug": null,
   "candidatos": [],
-  "origen": "adivinado",
-  "validacion": "dominio en ofertas"
+  "origen": null
  },
  {
   "nombre": "Platzi",
@@ -4664,11 +4648,10 @@
   "inversores": [],
   "modo": "filtro",
   "web_ok": true,
-  "ats": "lever",
-  "slug": "xepelin",
+  "ats": null,
+  "slug": null,
   "candidatos": [],
-  "origen": "adivinado",
-  "validacion": "nombre o dominio en ofertas"
+  "origen": null
  },
  {
   "nombre": "Toku",
@@ -4743,12 +4726,10 @@
   "inversores": [],
   "modo": "filtro",
   "web_ok": true,
-  "ats": "lever",
-  "slug": "company",
-  "candidatos": [
-   "lever:company"
-  ],
-  "origen": "web"
+  "ats": null,
+  "slug": null,
+  "candidatos": [],
+  "origen": null
  },
  {
   "nombre": "Doktuz",
